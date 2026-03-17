@@ -1,0 +1,16 @@
+{
+  "name": "family-messenger",
+  "version": "1.0.0",
+  "description": "Семейный веб-мессенджер с чатом и звонками",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "bcryptjs": "^2.4.3",
+    "uuid": "^9.0.0"
+  }
+}
